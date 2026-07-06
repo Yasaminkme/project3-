@@ -1,0 +1,13 @@
+Question 3 - Numerical integration of f(x)=exp(x^2) on [0,1]
+Reference value = 1.462651745907181
+
+Trapezoidal n=100: 1.462697049849272
+Absolute error: 4.530394209067978e-05
+
+Simpson n=100: 1.462651748926934
+Absolute error: 3.019752670141429e-09
+
+Gaussian n=10: 1.462651745907181
+Absolute error: 2.220446049250313e-16
+
+Error chart saved to: /mnt/data/project3_reorganized/question_03_integration/outputs/q3_integration_absolute_error.png
