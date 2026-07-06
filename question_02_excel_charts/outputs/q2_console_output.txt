@@ -1,0 +1,24 @@
+Question 2 - Excel Runtime Analysis
+
+Original data:
+Run time for different data size  Alg.1  Alg.2  Alg.3  Data_Size_KB
+                           100KB     50    200    100           100
+                           200KB     55    220    200           200
+                           300KB     60    240    300           300
+                           400KB     65    260    400           400
+                           500KB     70    280    500           500
+                           600KB     75    300    600           600
+
+Updated data after adding 700KB:
+Run time for different data size  Alg.1  Alg.2  Alg.3  Data_Size_KB
+                           100KB     50    200    100           100
+                           200KB     55    220    200           200
+                           300KB     60    240    300           300
+                           400KB     65    260    400           400
+                           500KB     70    280    500           500
+                           600KB     75    300    600           600
+                           700KB     80    320    700           700
+
+Mean runtime of Alg.2 for 100KB to 600KB = 250.0
+
+Chart files were saved in outputs/original and outputs/updated.
