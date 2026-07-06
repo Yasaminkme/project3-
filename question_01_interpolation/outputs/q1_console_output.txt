@@ -1,0 +1,14 @@
+Question 1 - Exact interpolation formulas
+Given points: [(6, 2), (5, 5), (4, 8), (3, 5), (2, 3), (1, 1)]
+
+Lagrange polynomial:
+P(x) = 7*x**5/40 - 71*x**4/24 + 147*x**3/8 - 1249*x**2/24 + 1369*x/20 - 31
+
+Natural cubic spline pieces:
+S(x) on [1, 2] = -39*x**3/209 + 117*x**2/209 + 340*x/209 - 1
+S(x) on [2, 3] = 195*x**3/209 - 117*x**2/19 + 3148*x/209 - 2081/209
+S(x) on [3, 4] = -28*x**3/11 + 5256*x**2/209 - 16481*x/209 + 17548/209
+S(x) on [4, 5] = 470*x**3/209 - 6768*x**2/209 + 31615*x/209 - 46580/209
+S(x) on [5, 6] = -94*x**3/209 + 1692*x**2/209 - 10685*x/209 + 23920/209
+
+Plot saved to: /mnt/data/project3_reorganized/question_01_interpolation/outputs/q1_lagrange_and_spline_plot.png
